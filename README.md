@@ -19,3 +19,23 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 • Improve time and space complexity across Easy, Medium, and Hard problems.
 
 • Maintain daily problem-solving consistency alongside my B.E. CSE and IIT Madras BS Data Science coursework.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+<!---LeetCode Topics End-->
