@@ -23,19 +23,28 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/bharath-sriram/leetcode-dsa/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/bharath-sriram/leetcode-dsa/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/bharath-sriram/leetcode-dsa/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
