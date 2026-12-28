@@ -25,6 +25,7 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 ## Array
 |  |
 | ------- |
+| [1550-three-consecutive-odds](https://github.com/bharath-sriram/leetcode-dsa/tree/master/1550-three-consecutive-odds) |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 |  |
