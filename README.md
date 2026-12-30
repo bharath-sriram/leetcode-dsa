@@ -26,10 +26,12 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 |  |
 | ------- |
 | [1550-three-consecutive-odds](https://github.com/bharath-sriram/leetcode-dsa/tree/master/1550-three-consecutive-odds) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharath-sriram/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharath-sriram/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/bharath-sriram/leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 |  |
@@ -47,5 +49,10 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharath-sriram/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/bharath-sriram/leetcode-dsa/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharath-sriram/leetcode-dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
