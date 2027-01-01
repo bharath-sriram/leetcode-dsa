@@ -59,4 +59,12 @@ Each folder is organized by LeetCode problem number and title (XXXX-problem-name
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/bharath-sriram/leetcode-dsa/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bharath-sriram/leetcode-dsa/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bharath-sriram/leetcode-dsa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
